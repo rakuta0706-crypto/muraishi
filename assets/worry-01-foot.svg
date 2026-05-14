@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">足の歩行不安</title>
+  <defs>
+    <style>
+      .line{fill:none;stroke:#31445c;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .skin{fill:#f4d6bf;stroke:#31445c;stroke-width:5;stroke-linejoin:round}
+      .cloth{fill:#d9e4dc;stroke:#31445c;stroke-width:5;stroke-linejoin:round}
+      .pain{fill:none;stroke:#e76f61;stroke-width:5;stroke-linecap:round}
+      .blue{fill:#eaf3ff}
+    </style>
+  </defs>
+  <rect width="240" height="180" rx="20" fill="#fff"/>
+  <ellipse cx="122" cy="148" rx="86" ry="16" class="blue"/>
+  <path d="M76 27c-6 24-8 49-3 72 2 10 11 17 21 16l21-3c10-2 17-11 15-21l-9-66z" class="cloth"/>
+  <path d="M146 24c-2 24 0 48 9 69 4 9 13 14 23 11l20-7c10-3 15-14 11-23l-23-61z" class="cloth"/>
+  <path d="M68 104c16-3 35-1 48 7 10 6 18 15 28 18 15 5 27 2 43 2 11 0 19 9 17 19-3 12-14 16-27 16h-79c-21 0-39-14-43-34-3-13 1-25 13-28z" class="skin"/>
+  <path d="M101 113c7 17 5 32-8 47" class="line"/>
+  <path d="M63 70c-13 8-23 21-26 36M53 58c-15 5-28 16-35 30" class="pain"/>
+  <path d="M198 49c14 4 27 14 34 28M207 34c12 2 22 9 29 19" class="pain"/>
+</svg>

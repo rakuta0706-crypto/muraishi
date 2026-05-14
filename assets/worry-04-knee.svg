@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">膝の痛み</title>
+  <defs>
+    <style>
+      .line{fill:none;stroke:#31445c;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .skin{fill:#f4d6bf;stroke:#31445c;stroke-width:5;stroke-linejoin:round}
+      .cloth{fill:#d9e4dc;stroke:#31445c;stroke-width:5;stroke-linejoin:round}
+      .pain{fill:none;stroke:#e76f61;stroke-width:5;stroke-linecap:round}
+      .mark{fill:#e76f61}
+    </style>
+  </defs>
+  <rect width="240" height="180" rx="20" fill="#fff"/>
+  <ellipse cx="121" cy="151" rx="82" ry="13" fill="#eaf3ff"/>
+  <path d="M78 25c-9 26-10 54-1 80l35-10c-6-22-5-44 2-66z" class="cloth"/>
+  <path d="M114 92c14-2 28 3 37 14 9 12 9 28-1 39-9 11-25 13-37 5-12-8-20-21-27-36-5-11 5-20 28-22z" class="skin"/>
+  <path d="M151 111c13 9 26 21 39 36" class="skin"/>
+  <path d="M99 121c14-2 28 4 38 16" class="line"/>
+  <path d="M151 71c19 4 34 14 47 29M146 51c18 2 33 10 45 23M72 105c-15 8-26 20-34 36" class="pain"/>
+  <circle cx="136" cy="104" r="8" class="mark"/>
+</svg>

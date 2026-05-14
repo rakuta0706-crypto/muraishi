@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">首・背中・腰のつらさ</title>
+  <defs>
+    <style>
+      .line{fill:none;stroke:#31445c;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .skin{fill:#f4d6bf;stroke:#31445c;stroke-width:5}
+      .cloth{fill:#cfdccf;stroke:#31445c;stroke-width:5;stroke-linejoin:round}
+      .pain{fill:none;stroke:#e76f61;stroke-width:5;stroke-linecap:round}
+      .hair{fill:#8c8f89;stroke:#31445c;stroke-width:5}
+    </style>
+  </defs>
+  <rect width="240" height="180" rx="20" fill="#fff"/>
+  <ellipse cx="120" cy="154" rx="76" ry="14" fill="#eaf3ff"/>
+  <path d="M103 58c2 18-3 29-15 39 12 22 36 35 67 35 1-22-4-43-18-61-8-11-20-17-34-13z" class="cloth"/>
+  <circle cx="98" cy="42" r="28" class="skin"/>
+  <path d="M75 42c6-22 28-34 49-22 4 11 0 23-12 31-9-8-19-11-37-9z" class="hair"/>
+  <path d="M91 52c10 8 21 8 31 0" class="line"/>
+  <path d="M126 77c-15 14-24 31-27 52M145 95c-12 9-18 22-19 40" class="line"/>
+  <path d="M54 58c-15 1-27 8-36 20M60 78c-15 3-27 12-34 26" class="pain"/>
+  <path d="M161 101c18 2 34 10 47 24M153 122c17 2 31 9 42 20" class="pain"/>
+</svg>

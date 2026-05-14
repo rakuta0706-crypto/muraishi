@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">腕の痛みやしびれ</title>
+  <defs>
+    <style>
+      .line{fill:none;stroke:#31445c;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+      .skin{fill:#f4d6bf;stroke:#31445c;stroke-width:5;stroke-linejoin:round}
+      .cloth{fill:#d9e4dc;stroke:#31445c;stroke-width:5;stroke-linejoin:round}
+      .pain{fill:none;stroke:#e76f61;stroke-width:5;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="240" height="180" rx="20" fill="#fff"/>
+  <ellipse cx="121" cy="151" rx="78" ry="13" fill="#eaf3ff"/>
+  <path d="M56 48c22-14 55-10 77 12l-24 35c-22-17-47-23-75-18 2-12 9-22 22-29z" class="cloth"/>
+  <path d="M104 78c20 14 41 28 65 38 10 4 22 2 29-6 8-9 5-21-6-26-22-10-43-23-61-40z" class="skin"/>
+  <path d="M169 113c4 15 3 27-3 37" class="skin"/>
+  <path d="M182 113c6 13 7 25 3 35" class="line"/>
+  <path d="M119 87c11 5 23 3 33-5" class="line"/>
+  <path d="M147 40c18-9 37-9 55 0M156 58c16-6 31-5 45 3" class="pain"/>
+  <path d="M79 105c-17 4-30 13-40 27M91 122c-14 5-25 13-33 24" class="pain"/>
+</svg>
